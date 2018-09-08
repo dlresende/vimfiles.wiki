@@ -1,1 +1,1 @@
-`\` Open/Close NERDTree
+`\` Open/close NERDTree
