@@ -1,6 +1,8 @@
 `\` Open/close NERDTree
 
 ## Folding
+Originally from vim-markdown
+
     zr: reduces fold level throughout the buffer
     zR: opens all folds
     zm: increases fold level throughout the buffer
