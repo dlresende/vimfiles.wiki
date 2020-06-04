@@ -21,3 +21,15 @@
 `\` -  Open file system explorer.  
 `<bar>` -  Reveal in file system explorer.  
 `<F8>` -  Overview file structure (tagbar)  
+`<cr>` -  Save by pressing <enter>  
+`<leader>z` -  Move back and forth through previous and next buffers with ,z and ,x  
+`<C-p>` -  Previous Window  
+`<leader>w=` -  Equal Size Windows  
+`<leader>wx` -  Swap Windows  
+`<leader>hs` -  Split window horizontally  
+`<leader>vs` -  Split window vertically  
+`<leader>sc` -  Close window splitting  
+`<space>` -  Disable highlight until next search  
+`<C-l>` -  Make line completion easier  
+`Y` -  make Y consistent with C and D. See :help Y.  
+`Y` -  Y in visual mode copies to system clipboard  
