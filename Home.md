@@ -4,6 +4,8 @@
 `gr` -  find references  
 `K` -  show documentation in preview window  
 `<leader>rn` -  rename symbol  
+`<leader>a` -  Apply codeAction to the selected region. Example: `<leader>aap` for current paragraph.  
+`<leader>ac` -  Apply codeAction to the current buffer.  
 `<leader>qf` -  apply AutoFix to problem on the current line  
 `if` -  select inside function/method  
 `af` -  select around function/method  
