@@ -31,6 +31,5 @@
 `<leader>sc` -  close window splitting  
 `<space>` -  disable highlight until next search  
 `Y` -  make Y consistent with C and D - see `:help Y`  
-`Y` -  copy to system clipboard in Visual mode  
 
 Full list of standard shortcuts available [here](https://vim.rtorr.com/).
