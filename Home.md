@@ -23,7 +23,7 @@
 `<cr>` -  save by pressing <enter>  
 `<leader>z` -  move to previous buffer  
 `<leader>x` -  move to next buffer  
-`<C-p>` -  move to previous window  
+`<C-p>` -  move to previous window (overrides CtrlP's default <C-p> trigger; CtrlP is mapped to <leader>f)  
 `<leader>w=` -  make windows the same size  
 `<leader>wx` -  swap windows  
 `<leader>hs` -  split window horizontally  
